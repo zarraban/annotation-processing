@@ -1,0 +1,5 @@
+org\example\project\generated\EmployeeDto.class
+org\example\project\generated\PersonDto.class
+org\example\project\Main.class
+org\example\project\entity\Employee.class
+org\example\project\entity\Person.class

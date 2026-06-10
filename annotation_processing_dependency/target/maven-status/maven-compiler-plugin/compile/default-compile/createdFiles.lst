@@ -1,0 +1,4 @@
+org\example\project\validator\IsEmailValidator.class
+org\example\project\annotation\CreateDtoEntity.class
+org\example\project\annotation\IsEmail.class
+org\example\project\processors\CreateDtoEntityAnnotationProcessor.class
